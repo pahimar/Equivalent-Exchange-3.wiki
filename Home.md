@@ -1,0 +1,1 @@
+Welcome to the Equivalent-Exchange-3 wiki!
