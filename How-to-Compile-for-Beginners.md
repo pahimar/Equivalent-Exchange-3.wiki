@@ -13,6 +13,8 @@ This has only been tested on Linux and currently is NOT an official How To.
 7. Get a clean (unmodded!) copy of minecraft_server.jar and also place it into the jars directory inside mcp
 8. Download the latest forge **source** for Minecraft 1.3.2 and unzip it into the mcp directory so that mcp/forge/install.sh exists
 9. Execute mcp/forge/install.sh or mcp/forge/install.cmd, depending on your platform. On Linux you might have to chmod +x install.sh before you can execute it. On some system configurations you need to execute install.sh from within the forge directory whereas on others it doesn't matter. Just check the output for error messages to find out what you need to do.
+10. Do the same thing with mcp/forge/fml/install.sh (see step 9 for further instructions, you might need to execute the script from the forge directory
+11. Inside mcp, execute decompile.sh
 
 ## Setup EE3
 
