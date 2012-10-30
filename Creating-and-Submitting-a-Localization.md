@@ -17,7 +17,7 @@ Now that you've forked the Equivalent Exchange repository, it's time to clone it
 Cloning your repository will vary based on how you access git.
 
 ### a: GitHub for Windows
-Cloning a repository in GFW is incredibly simple. All you have to do is open the GFW client, log into your account, then click on your name under the *github* header. This will list all of the repositories associated with your GitHub account (including our forked Equivalent Exchange 3 repository). To clone the repository, simply click on the Equivalent-Exchange-3 repo and click the Clone button. This will copy your repository to My Documents\GitHub\Equivalent-Exchange-3.
+Cloning a repository in GitHub For Windows is incredibly simple. All you have to do is open the GitHub For Windows client, log into your account, then click on your name under the *github* header. This will list all of the repositories associated with your GitHub account (including our forked Equivalent Exchange 3 repository). To clone the repository, simply click on the Equivalent-Exchange-3 repo and click the Clone button. This will copy your repository to My Documents\GitHub\Equivalent-Exchange-3.
 
 ![Cloning your Repository](http://minalien.com/wp-content/uploads/tutorialImages/ee3Localization/3-Clone.png)
 
@@ -42,7 +42,7 @@ Open the Equivalent-Exchange-3 repository under **local** in GitHub for Windows,
 Now that you've written your translation, it's time to push your changes to GitHub. Again, this will vary based on your Git client.
 
 ### a: GitHub for Windows
-This is the simplest step of all for GFW users - simply click the sync button, and your changes will be pushed to GitHub.
+This is the simplest step of all for GitHub For Windows users - simply click the sync button, and your changes will be pushed to GitHub.
 
 ![Syncing your changes](http://minalien.com/wp-content/uploads/tutorialImages/ee3Localization/5-Sync.png)
 
