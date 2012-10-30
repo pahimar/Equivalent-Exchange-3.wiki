@@ -1,6 +1,6 @@
 Welcome to the Equivalent-Exchange-3 wiki!
 
-The EE3 [[License]] terms can be viewed [[Here|License]]
+The EE3 [[License]] terms can be viewed [[here|License]]
 
 ## Development Help
 * [[Creating and Submitting a Localization]]
