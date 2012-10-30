@@ -48,3 +48,5 @@ This is the simplest step of all for GFW users - simply click the sync button, a
 
 ## 7. Submitting a Pull request
 Now that you've submitted your repository to GitHub, it's time to submit a pull request. This will tell the main EE3 repository that you've made some changes that need to be included in the main repository. Go to your repository on GitHub (in your web browser, not your client) - all you have to do is click the Pull Request button, and wait for pahimar to approve the changes. If you've made any mistakes and need to fix them, all you have to do is re-sync (or push) your changes before the pull request is approved. If your pull request was already approved, simply issue a new one after pushing the changes to GitHub.
+
+![Pull Request](http://minalien.com/wp-content/uploads/tutorialImages/ee3Localization/6-Pull.png)
