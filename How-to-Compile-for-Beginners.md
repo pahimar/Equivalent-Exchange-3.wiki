@@ -1,7 +1,7 @@
-# This is Work in Progress and might not work yet!  This is also out of date, see the README for up-to-date info.
+# This is Work in Progress and might not work yet!
 
 ## Setup MCP
-
+This is out of date, see the README for better up-to-date info.
 Prerequisites: If you don't know what a JDK is and how to install it, you probably won't be able to follow this tutorial properly.
 
 This has only been tested on Linux and currently is NOT an official How To.
