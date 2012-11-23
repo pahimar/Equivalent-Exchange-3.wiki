@@ -1,4 +1,4 @@
-# This is Work in Progress and might not work yet!
+# This is Work in Progress and might not work yet!  This is also out of date, see the README for up-to-date info.
 
 ## Setup MCP
 
