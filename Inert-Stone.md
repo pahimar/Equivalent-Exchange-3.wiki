@@ -1,6 +1,6 @@
 The current starting point for everything EE related.
 
-![recipe](http://i.imgur.com/atdnz.png)
+![recipe](http://i.imgur.com/4r3Pa.png)
 
 (Last updated during version pre1d)
 
