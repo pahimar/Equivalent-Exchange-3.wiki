@@ -5,3 +5,7 @@ The EE3 [[License]] terms can be viewed [[here|License]]
 ## Development Help
 * [[Creating and Submitting a Localization]]
 * [[How to Compile for Beginners]]
+
+Game Related Info
+-----------------
+[[Inert Stone]]
