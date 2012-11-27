@@ -7,4 +7,4 @@ The EE3 [[License]] terms can be viewed [[here|License]]
 * [[How to Compile for Beginners]]
 
 ## Game Related Info
-[[Inert Stone]]
+* [[Inert Stone]]
