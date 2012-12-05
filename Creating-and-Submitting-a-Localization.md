@@ -33,7 +33,7 @@ First, browse to your repository (with GitHub For Windows, this will be in My Do
 
 Using any text editor (For Windows, it is recommended that you use [Notepad++](http://notepad-plus-plus.org/)), create your localization. Copy the _en_US.xml_ file and rename it based on the locale you wish to translate to (for example, Japanese would be _ja_JP.xml_). If you don't know your locale, you can get a list from [Oracle's website](http://www.oracle.com/technetwork/java/javase/locales-137662.html).
 
-**IMPORTANT:** Make sure that when you save the file, your localization file is saved with _UTF-8_ encoding, _with_ DOM support. In Notepad++, you can do this by going to the Encoding menu and selecting UTF-8.
+**IMPORTANT:** Make sure that when you save the file, your localization file is saved with _UTF-8_ encoding, _with_ BOM support. In Notepad++, you can do this by going to the Encoding menu and selecting UTF-8.
 
 ![Encoding in Notepad++](http://minalien.com/wp-content/uploads/tutorialImages/ee3Localization/2-Encoding.png)
 
