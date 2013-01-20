@@ -2,6 +2,7 @@
 Prerequisites: If you don't know what a JDK is and how to install it, you probably won't be able to follow this tutorial properly.
 
 This is currently is NOT an official How-To.
+You might also want to see [here] (https://github.com/pahimar/Equivalent-Exchange-3#compiling-equivalent-exchange-3), it's usually always more up-to-date.
 
 ## Setup MCP
 1. Create an empty directory for EE3 development. This directory is referenced as `mcdev` from now on
