@@ -4,4 +4,4 @@ The current starting point for everything EE3 related.
 
 (Last updated during version pre1d-recipe still current as of pre1f.)
 
-Updated by Zer0t3ch. Data taken from [here](https://dl.dropbox.com/u/25591134/EE3/changelog.txt))
+Updated by Zer0t3ch. Data taken from [here](https://dl.dropbox.com/u/25591134/EE3/changelog.txt).
