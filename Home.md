@@ -8,3 +8,6 @@ The EE3 [[License]] terms can be viewed [[here|License]].
 
 ## Game Related Info
 * [[Inert Stone]]
+
+## Random
+* [[Commands]]
