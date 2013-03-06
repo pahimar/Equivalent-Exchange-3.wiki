@@ -1,8 +1,7 @@
 Crafted as so:
 
-XXX
-XOX
-XXX
+* XXX
+* XOX
+* XXX
 
-X = [[Shard of Minium]]
-O = [[Inert Stone]]
+X = [[Shard of Minium]] | O = [[Inert Stone]]
