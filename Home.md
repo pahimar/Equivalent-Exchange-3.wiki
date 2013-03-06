@@ -8,6 +8,7 @@ The EE3 [[License]] terms can be viewed [[here|License]].
 * [[Block Protection]]
 
 ## Game Related Info
+* [[Getting Started]]
 * [[Shards of Minium]]
 * [[Inert Stone]]
 * [[Minium Stone]]
