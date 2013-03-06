@@ -9,7 +9,7 @@ The EE3 [[License]] terms can be viewed [[here|License]].
 
 ## Game Related Info
 * [[Getting Started]]
-* [[Shards of Minium]]
+* [[Shard of Minium]]
 * [[Inert Stone]]
 * [[Minium Stone]]
 
