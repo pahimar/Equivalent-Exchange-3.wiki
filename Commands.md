@@ -1,5 +1,5 @@
 In-Game commands allow the player to change certain EE3 related settings/configs while in game. 
-(Tab autocomplete compatible.)
+(Tab auto-complete compatible.)
 
 Specific examples include:
 * /ee3 overlay position top right
