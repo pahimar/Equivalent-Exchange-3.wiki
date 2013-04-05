@@ -1,0 +1,1 @@
+Currently, the Philosophers Stone is almost identical in function to the [[Minium Stone]].  The only difference is that it cannot break, and it has no crafting recipe.
