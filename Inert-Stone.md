@@ -1,4 +1,4 @@
-The current starting point for everything EE3 related.
+The current starting point for everything EE3 related.  You will need this to craft the [[Minium Stone]].
 
 ![recipe](http://i.imgur.com/4r3Pa.png)
 
