@@ -2,13 +2,16 @@
 
 **A:** The command line is at the heart of every operating system.  It's `Command Prompt` for Windows and `Terminal` for Mac and Linux.
 
+
 **Q:** `javac` or `gradle` keeps giving me an error!
 
 **A:** Make sure the locations you typed are correct.  For example, if you typed `C:\Java` for `JAVA_HOME`, make sure `C:\Java` exists, and there's a `bin` folder inside of it.
 
+
 **Q:** Gradle keeps saying `BUILD FAILED` and I don't know how to fix it!
 
 **A:** Make sure you executed `gradle setupDevWorkspace`.  If you already did, try doing it again.  If it still fails, try creating an issue.
+
 
 **Q:** My issue/PR was closed!
 
