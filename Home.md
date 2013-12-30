@@ -1,6 +1,6 @@
 Welcome to the Equivalent Exchange 3 wiki!
 
-The EE3 [[License]] terms can be viewed [[here|License]].  The full files are available [here](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING) and [here](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING.LESSER).
+The EE3 [[License]] terms can be viewed [[here|License]].  The full files are available [here (GPLv3)](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING) and [here (LGPLv3)](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING.LESSER).
 
 ## WIP Items
 * Calcinator
@@ -25,3 +25,4 @@ Please don't report issues on the above.  Once they're deemed non-WIP, then you 
 
 ## Random
 * [[Commands]]
+* [[FAQ]]
