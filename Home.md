@@ -25,4 +25,4 @@ Please don't report issues on the above.  Once they're deemed non-WIP, then you 
 
 ## Random
 * [[Commands]]
-* [[FAQ|Frequently Reported Questions]]
+* [[FAQ|Frequently Asked Questions]]
