@@ -12,7 +12,7 @@
 
 **Q:** Gradle keeps saying `BUILD FAILED` and I don't know how to fix it!
 
-**A:** Make sure you executed `gradle setupDevWorkspace`.  If you already did, try doing it again.  If it still fails, try creating an issue.
+**A:** Make sure you executed `gradle setupDevWorkspace`.  If you already did, try doing it again.  If it still fails, try `gradle setupDevWorkspace --refresh-dependencies` before creating an issue.
 
 ***
 
