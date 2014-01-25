@@ -1,3 +1,5 @@
+IMPORTANT:  This is the repo's FAQ, if you're looking for the FAQ for EE3 itself, try the Minecraft Forums link in the README.
+
 **Q:** What's a command line?
 
 **A:** The command line is at the heart of every operating system.  It's `Command Prompt` for Windows and `Terminal` for Mac and Linux.
