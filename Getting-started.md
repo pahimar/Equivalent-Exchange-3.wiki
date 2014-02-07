@@ -1,4 +1,4 @@
--------| Minecraft 1.5.4 PRE1H |-------
+-------| Minecraft 1.5.2 PRE1H |-------
 
 To get started, you need to kill mobs in order to get [[Minium Shards]].  They are dropped by any mob, but are a bit rare.
 
