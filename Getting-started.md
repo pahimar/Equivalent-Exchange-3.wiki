@@ -15,8 +15,9 @@ To get started on making that wonderful [[Minium Stone]] were going to need a fe
 
 To start off you'll want to craft a [[Calcinator]].
 
-Then you'll want a [[Aludel]].
-
-And finally a [[Glass Bell]].
+Then you'll want a [[Aludel]] and [[Glass Bell]]. You'll Place the Glass Bell on top of the Aludel.
 
 Next you'll want to get some Coal or Charcoal to fuel your new Blocks. We'll be using the Calcinator to make some nifty [[Minium dust]]. Which will allow us to make a [[Minium Stone]] from a [[Inert Stone]].
+
+Currently the cheapest item we can use to make [[Minium Dust]] will be Diamonds. We'll need 8 diamonds. Place them inside the Calcinator to get 8 Dust. Next you'll want a [[Inert Stone]] along with your 8 dust, Place them into your Aludel. 
+Viola! You got a [[Minium Stone]]
