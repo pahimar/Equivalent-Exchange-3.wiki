@@ -19,7 +19,6 @@ Please don't report issues on the above.  Once they're deemed non-WIP, then you 
 
 ## Game Related Info
 * [[Getting Started]]
-
 * [[Verdant Dust]]
 * [[Azure Dust]]
 * [[Minium Dust]]
@@ -27,10 +26,10 @@ Please don't report issues on the above.  Once they're deemed non-WIP, then you 
 * [[Minium Shards]]
 * [[Inert Stone]]
 * [[Minium Stone]]
-
 * [[Calcinator]]
 * [[Aludel]]
 * [[Alchemical Chest]]
+
 ## Random
 * [[Commands]]
 * [[FAQ|Frequently Asked Questions]]
