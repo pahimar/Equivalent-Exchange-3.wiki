@@ -9,7 +9,7 @@ You can then craft a [[Minium Stone]].
 
 -------| 1.6.4 Beta Builds |-------
 
-**_Recipes/Images will be placed soon. Just need to make the other pages. In the mean time, please use NEI for recipe's._**
+**_Recipes/Images will be placed soon. Just need to make the other pages. In the mean time, please use NEI for recipes._**
 
 To get started on making that wonderful [[Minium Stone]] we're going to need a few things to start off. Unlike in previous builds you no longer obtain [[Minium Shards]] from defeating mobs.  Instead, we now need [[Minium Dust]]!
 
