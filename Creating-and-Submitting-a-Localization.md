@@ -1,6 +1,6 @@
 NOTE:  The pictures don't seem to be working, nothing I can do about that (it's minalien's website, after all.)
 
-**IMPORTANT**:  PAHIMAR IS NOT ACCEPTING ANY LOCALIZATIONS UNTIL A PUBLIC VERSION IS ABOUT TO BE RELEASED**
+**IMPORTANT:  PAHIMAR IS NOT ACCEPTING ANY LOCALIZATIONS UNTIL A PUBLIC VERSION IS ABOUT TO BE RELEASED**
 ## 1. Install Git on your computer.
 The first step to creating a localization is to install the Git version control software on your computer. There are a variety of tutorials on installing and using Git around the web - this will vary based on your operating system:
 * [GitHub for Windows](http://windows.github.com/) (**Recommended for Windows users unfamiliar with git!**)
