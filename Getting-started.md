@@ -13,8 +13,7 @@ You can then craft a [[Minium Stone]].
 
 To get started on making that wonderful [[Minium Stone]] we're going to need a few things to start off. Unlike in previous builds you no longer obtain [[Minium Shards]] from defeating mobs.  Instead, we now need [[Minium Dust]]!
 
-To start off you'll want to craft a [[Calcinator]]. like so,
-![](http://i.imgur.com/IqVITNR.png?1)
+To start off you'll want to craft a [[Calcinator]].
 
 Then you'll want a [[Aludel]] and [[Glass Bell]].  Place the Glass Bell on top of the Aludel.
 
