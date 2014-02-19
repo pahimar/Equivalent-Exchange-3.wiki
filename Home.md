@@ -1,4 +1,4 @@
-Welcome to the Equivalent Exchange 3 wiki!
+Welcome to the (WIP) Equivalent Exchange 3 wiki!
 
 The EE3 [[License]] terms can be viewed [[here|License]].  The full files are available [here (GPLv3)](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING) and [here (LGPLv3)](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING.LESSER).
 
