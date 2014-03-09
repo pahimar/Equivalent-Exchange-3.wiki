@@ -10,4 +10,7 @@ Can be used to transmute in-game objects by (shift+)right-clicking.  Can also be
 
 v0.1 Recipes
 
-Place an [[Aludel]] on the ground and place 8 [[Minium Dust]] in one of the top two slots. Then place an [[Inert Stone]] in the other. Place fuel in the bottom slot, and let the Dust combine iwth the Inert Stone to create a Minium Stone.
+--New in v0.1--
+Created using a [[Aludel]].
+
+Place 8 [[Minium Dust]] in the 2nd slot up, then place an [[Inert Stone]] in the top slot. Place fuel in the  fuel slot, allow to process.
