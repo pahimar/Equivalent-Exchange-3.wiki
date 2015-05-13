@@ -1,14 +1,10 @@
-Aludel is used to infuse items with dusts. It requires two parts to function.
-***
-1. Aludel base:
-
-***
-
+Aludel is used to infuse items with dusts. It requires two parts to function:
+Aludel base:
 ![Aludel Recipe](http://i.imgur.com/xVX0Ujo.png)
 
 ***
 
-2. Glass bell
+Glass bell
 
 ***
 
