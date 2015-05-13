@@ -1,7 +1,5 @@
 Aludel is used to infuse items with dusts. It requires two parts to function.
-
 ***
-
 1. Aludel base:
 
 ***
