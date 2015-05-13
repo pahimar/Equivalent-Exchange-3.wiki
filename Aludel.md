@@ -1,4 +1,4 @@
-### Aludel is used to infuse items with dusts.
+### Aludel is basic machine used to infuse items with dusts.
 ### Place a Glass Bell on top of Aludel Base and you have a working Aludel.
 ![Aludel](http://i.imgur.com/arxSqT3.png)
 ### Aludel base:
