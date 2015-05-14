@@ -10,7 +10,7 @@ The EE3 License terms can be viewed [[here|License]].  The full files are availa
 
 **Mechanics**
 * [[Transmutation]]
-* [[Knowledge]]
+* [[Research]]
 * [[EMC Values]]
 <br>
 
