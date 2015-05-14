@@ -4,13 +4,21 @@ The EE3 [[License]] terms can be viewed [[here|License]].  The full files are av
 
 ## Game Related Info
 * [[Getting Started]]
-            * Mechanics
-* [[Aludel]]
-* [[Calcinator]]
+### Mechanics
 * [[Transmutation]]
+* [[Knowledge]]
+* [[EMC Values]]
+### Machines
+* [[Calcinator]]
+* [[Aludel]]
+### Blocks
+* [[Alchemical Chests]]
+### Multiblocks
+* [[Transmutation Tablet]]
+### Items
 * [[Ash]]
 * [[Verdant Dust]]
 * [[Azure Dust]]
 * [[Minium Dust]]
 * [[Chalk]]
-* [[EMC Values]]
+* [[Tome of Knowledge Sharing]]
