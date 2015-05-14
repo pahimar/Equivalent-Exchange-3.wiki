@@ -15,6 +15,8 @@ The EE3 [[License]] terms can be viewed [[here|License]].  The full files are av
 **Machines**
 * [[Calcinator]]
 * [[Aludel]]
+* [[Research Station]]
+* [[Augmentation Table]]
 <br>
 
 **Blocks**
@@ -27,10 +29,16 @@ The EE3 [[License]] terms can be viewed [[here|License]].  The full files are av
 * [[Transmutation Tablet]]
 <br>
 
-**Items**
+**Dusts**
 * [[Ash]]
 * [[Verdant Dust]]
 * [[Azure Dust]]
 * [[Minium Dust]]
+
+**Items**
 * [[Chalk]]
 * [[Tome of Alchemical Knowledge]]
+* [[Scrol of Transmutation Knowledge]]
+* [[Alchemical Bags]]
+* [[Alchemical Chests Upgrades]]
+* [[Divining Rod]]
