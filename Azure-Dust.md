@@ -1,4 +1,4 @@
---New in v0.1--
-Created using a [[Calcinator]].
-
-Place anything with an EMC value of 2048-8191 into the top slot, place fuel in the bottom slot then wait.
+* Created using a [[Calcinator]].
+* Place anything with an [[EMC value]] of 2048-8191 the top slot, place fuel in the bottom slot then wait.
+* Used to infuse items in [[Aludel]].
+* Used to make the second tier of [[Alchemical Chest|Alchemical Chest]] and [[Alchemical Bag|Alchemical Bags]], also to get [[Minium Dust]], [[Alchemical Coal]], [[Mobius Fuel]] and [[Aeternalis Fuel]].
