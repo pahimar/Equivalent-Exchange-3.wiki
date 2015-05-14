@@ -4,6 +4,7 @@ The EE3 [[License]] terms can be viewed [[here|License]].  The full files are av
 
 ## Game Related Info
 * [[Getting Started]]
+            * Mechanics
 * [[Aludel]]
 * [[Calcinator]]
 * [[Transmutation]]
@@ -13,12 +14,3 @@ The EE3 [[License]] terms can be viewed [[here|License]].  The full files are av
 * [[Minium Dust]]
 * [[Chalk]]
 * [[EMC Values]]
-
-## Development Help
-* [[Creating and Submitting a Localization]]
-* [[How to Compile for Beginners]]
-* [[Block Protection]]
-
-## Other
-* [[Commands]]
-* [[FAQ|Frequently Asked Questions]]
