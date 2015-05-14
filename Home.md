@@ -24,7 +24,7 @@ The EE3 License terms can be viewed [here (GPLv3)](https://github.com/pahimar/Eq
 **Blocks**
 * [[Alchemical Chests]]
 * [[Glass Bell]]
-* [[Chalk Block]]
+* [[Chalk|Chalk Block]]
 * [[Ash Infused Stone]]
 <br>
 
@@ -41,7 +41,7 @@ The EE3 License terms can be viewed [here (GPLv3)](https://github.com/pahimar/Eq
 **Items**
 * [[Chalk]]
 * [[Tome of Alchemical Knowledge]]
-* [[Scrol of Transmutation Knowledge]]
+* [[Scroll of Transmutation Knowledge]]
 * [[Alchemical Bags]]
 * [[Alchemical Chests Upgrades]]
 * [[Divining Rod]]
