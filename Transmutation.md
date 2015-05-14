@@ -3,5 +3,4 @@
 ![EMCTooltip](http://i.imgur.com/tad0enc.png)
 <br>
 * To transmutate items you need to [[research|Research]] each indivual item to transmutate into using 
-<br>
 [[Transmutation Tablet|Transmutation Tablet]]
