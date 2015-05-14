@@ -5,12 +5,12 @@ The EE3 [[License]] terms can be viewed [[here|License]].  The full files are av
 ## Game Related Info
 * [[Getting Started]]
 <br>
-### Mechanics
+**Mechanics**
 * [[Transmutation]]
 * [[Knowledge]]
 * [[EMC Values]]
 <br>
-### Machines
+**Machines**
 * [[Calcinator]]
 * [[Aludel]]
 <br>
@@ -19,10 +19,10 @@ The EE3 [[License]] terms can be viewed [[here|License]].  The full files are av
 * [[Glass Bell]]
 * [[Chalk Block]]
 <br>
-### Multiblocks
+**Multiblocks**
 * [[Transmutation Tablet]]
 <br>
-### Items
+**Items**
 * [[Ash]]
 * [[Verdant Dust]]
 * [[Azure Dust]]
