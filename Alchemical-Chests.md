@@ -1,5 +1,5 @@
-* Alchemical Chests are crafted in Aludel
-* They function like a normal chest but have more storage and can be put next to each other
+* Alchemical Chests are blocks crafted in [[Aludel]].
+* They function like a normal chest but have more storage and can be put next to each other.
 * They come in 3 tiers:
 <br>
 **1. Verdant (small) 48 slots**
