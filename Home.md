@@ -45,3 +45,9 @@ The EE3 License terms can be viewed [here (GPLv3)](https://github.com/pahimar/Eq
 * [[Alchemical Bags]]
 * [[Alchemical Chests Upgrades]]
 * [[Divining Rod]]
+
+**Fuels**
+
+* [[Alchemical Coal]]
+* [[Mobius Fuel]]
+* [[Aeternalis Fuel]]
