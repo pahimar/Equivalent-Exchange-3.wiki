@@ -6,6 +6,6 @@
 
 1. Build a 3x3 pedestal of Ash Infused Stone.
 2. Draw a 3x3 [[Chalk Circle|Chalk]]. You can adjust the Chalk Circle Size by pressing V and SHIFT + V.
-3. Right click it with an empty hand.
+3. Shift + Right click it with an empty hand.
 
 ![Tablet GUI](http://i.imgur.com/sw3mHcN.png)
