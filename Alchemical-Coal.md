@@ -1,3 +1,3 @@
 * Alchemical Coal is a first tier of fuel.
-* It is created in [[Aludel]] with 4 coal and 1 [[Ash]].
-* It lasts for 32 furnace operations (equivalent to 4 coal).
+* It is created in [[Aludel]] with 1 coal and 32 [[Verdant Dust]] or 1 [[Azure Dust]].
+* It lasts for 64 furnace operations (equivalent to 8 coal).
