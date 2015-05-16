@@ -11,7 +11,7 @@ The EE3 License terms can be viewed [here (GPLv3)](https://github.com/pahimar/Eq
 **Mechanics**
 * [[Transmutation]]
 * [[Research]]
-* [[EMC Values]]
+* [[EMC Value]]
 <br>
 
 **Machines**
