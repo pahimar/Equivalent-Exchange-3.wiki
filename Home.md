@@ -1,10 +1,12 @@
+![EE3 logo](http://i.imgur.com/EEpgv.png)
+<br>
 Welcome to the [WIP] Equivalent Exchange 3 wiki!
 
 This wiki is pretty small, outdated and has missing pictures, but don't worry leSamo is working hard to get it up and running.
 
 The EE3 License terms can be viewed [here (GPLv3)](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING) and [here (LGPLv3)](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING.LESSER).
 
-## Game Related Info
+### Game Related Info
 * [[Getting Started]]
 <br>
 
