@@ -1,0 +1,4 @@
+* Chalk Block is used to obtain [[Chalk]], which is required to get [[Transmutation Tablet]].
+![](http://i.imgur.com/kxWiWOP.png)
+* On break Chalk Block drops 2-4 Chalks.
+![Chalk Block](http://i.imgur.com/8bYYRLN.png)
