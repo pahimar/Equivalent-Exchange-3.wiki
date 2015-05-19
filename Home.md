@@ -43,10 +43,10 @@ The EE3 License terms can be viewed [here (GPLv3)](https://github.com/pahimar/Eq
 **Items**
 * [[Chalk]]
 * [[Tome of Alchemical Knowledge]]
-* [[Scroll of Transmutation Knowledge]]
+* [[Scroll of Transmutation Knowledge]] _[WIP]_
 * [[Alchemical Bags]]
-* [[Alchemical Chests Upgrades]]
-* [[Divining Rod]]
+* [[Alchemical Chests Upgrades]] _[WIP]_
+* [[Divining Rod]] _[WIP]_
 
 **Fuels**
 
