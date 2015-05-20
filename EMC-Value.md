@@ -7,7 +7,7 @@
 
 | Object        | EMC Value     |
 |:-------------:|:-------------:|
-Note1|1
+_Note1_|1
 Button, Stone Pressure Plate|2
 Gravel, Nether Brick, Stick, Sandstone, Sandstone Slab, Flint|4
 Lever|5
@@ -17,7 +17,7 @@ Cobweb, Fence, Fishing Rod, String, Wooden Stairs|12
 Ladder, Arrow|14
 Flower, Rose, Lily Pad, Wooden Pressure Plate, Seeds, Melon Seeds, Pumpkin Seeds|16
 Wheat, Trap Door, Sticky Resin, Nether Wart, Rotten Flesh, Slimeball|24
-Note2|32
+_Note2_|32
 Wool (all colors), Bone Meal, Feather|48
 Soul Sand|49
 Chest, Obsidian, Redstone, Porkchop, Beef, Fish, Chicken, Leather, Clay	|64
@@ -32,26 +32,16 @@ Jack'o'Lantern, Melon, Pumpkin, Bed, Bone|144
 Moss Stone|145
 Gunpowder, Fermented Spider Eye, Saddle|192
 Glistering Melon|243
-Brick Block, Brick Slab, Clay Block, Detector Rail, Iron Ingot, Tin Ingot	
-256
-Bookshelf	
-336
-Brick Stairs, Piston	
-348
-Sticky Piston	
-372
-Cake, Glowstone Dust	
-384
-Blaze Powder, Bucket	
-768
-Water Bucket	
-769
-Magma Cream	
-792
-Lava bucket	
-832
-Milk bucket	
-833
+Brick Block, Brick Slab, Clay Block, Detector Rail, Iron Ingot|256
+Bookshelf|336
+Brick Stairs, Piston|348
+Sticky Piston|372
+Cake, Glowstone Dust|384
+Blaze Powder, Bucket|768
+Water Bucket|769
+Magma Cream|792
+Lava bucket|832
+Milk bucket|833
 Lapis Lazuli	
 864
 TNT	
