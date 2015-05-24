@@ -1,4 +1,4 @@
-* Alchemical Bags are items crafted in [[Aludel]].
+* Alchemical Bags are items crafted in the [[Aludel]].
 * They function like a portable storage.
 * They come in 3 tiers:
 <br>
