@@ -3,5 +3,5 @@
 ![](http://i.imgur.com/NMDiGsF.png)
 * Place a [[Tome of Alchemical Knowledge]] in the left slot and item you want to research in the right slot.
 ![](http://i.imgur.com/NXoMOeA.png)
-* Item will be consumed and added to the Tome of Alchemical Knowledge.
-* Research station is sided (If you attach a hopper to the Research Table and place items in it to learn multiple items without manually adding them in).
+* The item will be consumed and added to the Tome of Alchemical Knowledge.
+* Research station is sided (You can attach a hopper to the Research Table and place items in it to learn multiple items without manually adding them in).
