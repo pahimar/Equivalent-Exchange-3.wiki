@@ -1,5 +1,5 @@
-* Calcinator is basic machine used to break down. objects into a substance called "dust."
-* There are four levels of dust and are used in various recipes to craft magical objects.
+* Calcinator is a basic machine used to break down. objects into a substance called dust.
+* There are four levels of dust which are used in various recipes to craft magical objects.
 
 1. [[Ash]]: Less than 64 EMC 
 <br>
