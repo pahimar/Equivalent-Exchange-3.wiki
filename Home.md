@@ -2,7 +2,7 @@
 <br>
 Welcome to the [WIP] Equivalent Exchange 3 wiki!
 
-This wiki is pretty small, outdated and has missing pictures, but don't worry leSamo is working hard to get it up and running.
+This wiki is pretty small, outdated and has missing pictures, but don't worry, leSamo is working hard to get it up and running.
 
 **Wiki construction progress:**
 <br>
@@ -12,9 +12,9 @@ Step 2 - Adding images █████▒▒▒▒▒ 50%
 <br>
 Step 3 - Grammar ████████▒▒ 80%
 <br>
-Step 4 - Stylistics ▒▒▒▒▒▒▒▒▒▒ 0%
+Step 4 - Stylistics ██▒▒▒▒▒▒▒▒ 20%
 <br>
-Step 5 - Consistency ▒▒▒▒▒▒▒▒▒▒ 0%
+Step 5 - Consistency ██▒▒▒▒▒▒▒▒ 20%
 <br>
 Step 6 - Final touches ▒▒▒▒▒▒▒▒▒▒ 0%
 
