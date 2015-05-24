@@ -4,6 +4,16 @@ Welcome to the [WIP] Equivalent Exchange 3 wiki!
 
 This wiki is pretty small, outdated and has missing pictures, but don't worry leSamo is working hard to get it up and running.
 
+**Wiki construction progress:**
+<br>
+Step 1 - Gathering Information ██████████ 100%
+<br>
+Step 2 - Adding images █████▒▒▒▒▒ 50%
+<br>
+Step 3 - Stylistics & Grammar ▒▒▒▒▒▒▒▒▒▒ 0%
+<br>
+Step 4 - Final touches ▒▒▒▒▒▒▒▒▒▒ 0%
+
 The EE3 License terms can be viewed [here (GPLv3)](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING) and [here (LGPLv3)](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING.LESSER).
 
 ### Game Related Info
