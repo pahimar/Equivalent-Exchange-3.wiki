@@ -1,5 +1,5 @@
-* Alchemical Coal is a first tier of fuel.
-* It is created in [[Aludel]]:
+* The Alchemical Coal is a first tier of fuel.
+* It is created in the [[Aludel]]:
 <br>
 1 coal + 32 [[Verdant Dust]] = 1 Alchemical Coal
 <br>
