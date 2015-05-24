@@ -1,6 +1,6 @@
-* Transmutation Tablet is a multiblock structure used to [[Transmutate|Transmutation]] items.
+* The Transmutation Tablet is a multiblock structure used to [[Transmutate|Transmutation]] items.
 * To build it you need 9 [[Ash Infused Stone]] and a [[Chalk]].
-* It requires [[Tome of Alchemical Knowledge]] to function.
+* It requires the [[Tome of Alchemical Knowledge]] to function.
 
 ![Transmutation Tablet](http://i.imgur.com/2h4jP5I.png)
 
