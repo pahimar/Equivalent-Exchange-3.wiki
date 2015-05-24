@@ -10,9 +10,13 @@ Step 1 - Gathering Information ██████████ 100%
 <br>
 Step 2 - Adding images █████▒▒▒▒▒ 50%
 <br>
-Step 3 - Stylistics & Grammar ▒▒▒▒▒▒▒▒▒▒ 0%
+Step 3 - Grammar ████████▒▒ 80%
 <br>
-Step 4 - Final touches ▒▒▒▒▒▒▒▒▒▒ 0%
+Step 4 - Stylistics ▒▒▒▒▒▒▒▒▒▒ 0%
+<br>
+Step 5 - Consistency ▒▒▒▒▒▒▒▒▒▒ 0%
+<br>
+Step 6 - Final touches ▒▒▒▒▒▒▒▒▒▒ 0%
 
 The EE3 License terms can be viewed [here (GPLv3)](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING) and [here (LGPLv3)](https://github.com/pahimar/Equivalent-Exchange-3/blob/master/COPYING.LESSER).
 
