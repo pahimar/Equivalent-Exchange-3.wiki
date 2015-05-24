@@ -34,7 +34,7 @@ The EE3 License terms can be viewed [here (GPLv3)](https://github.com/pahimar/Eq
 * [[Calcinator]]
 * [[Aludel]]
 * [[Research Station]]
-* [[Augmentation Table]]
+* [[Augmentation Table]] _[WIP]_
 <br>
 
 **Blocks**
