@@ -4,4 +4,4 @@
 <br>
 ![EMCTooltip](http://i.imgur.com/tad0enc.png)
 <br>
-* You can only transmutateinto items you have already researched via [[Transmutation Tablet]].
+* You can only transmutate into items you have already researched via [[Transmutation Tablet]].
