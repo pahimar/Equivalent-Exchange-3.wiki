@@ -8,13 +8,13 @@ This wiki is pretty small, outdated and has missing pictures, but don't worry, l
 <br>
 Step 1 - Gathering Information ██████████ 100%
 <br>
-Step 2 - Adding images █████▒▒▒▒▒ 50%
+Step 2 - Adding images ███████▒▒▒ 70%
 <br>
-Step 3 - Grammar ████████▒▒ 80%
+Step 3 - Grammar ██████████ 100%
 <br>
 Step 4 - Stylistics ██▒▒▒▒▒▒▒▒ 20%
 <br>
-Step 5 - Consistency ██▒▒▒▒▒▒▒▒ 20%
+Step 5 - Consistency ████▒▒▒▒▒▒ 40%
 <br>
 Step 6 - Final touches ▒▒▒▒▒▒▒▒▒▒ 0%
 
