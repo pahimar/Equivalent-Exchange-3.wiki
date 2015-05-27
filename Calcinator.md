@@ -9,4 +9,4 @@
 <br>
 4. [[Minium Dust]]: More than or equal to 8192
 
-![Crafting Recipe](http://i.imgur.com/IqVITNR.png)
+![Crafting Recipe](http://i.imgur.com/nWLVx3g.png)
