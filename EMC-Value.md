@@ -56,7 +56,7 @@ Gold Ingot, Powered Rail, Azure Dust|2,048
 Iron Block|2,304
 Ghast Tear|4,096
 Lapis Lazuli Block|7,776
-Diamond, Minium Dust|8,192
+Diamond, Emerald, Minium Dust|8,192
 Diamond Shovel|8,200
 Jukebox|8,256
 Diamond Sword|16,388
