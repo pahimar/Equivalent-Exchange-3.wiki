@@ -1,0 +1,1 @@
+This page will explain how the energy value system works, and how values are generated
