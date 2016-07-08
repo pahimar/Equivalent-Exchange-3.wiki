@@ -4,6 +4,6 @@
 * First right click will bind it to the player.
 * Player can own multiple Alchenomicons and they will be synced.
 * To research new items simply put it in the right slot of the [[Research Station]] and the item you want to learn in the left slot.
-* The item will be consumed and displayed in the Alchenomicon
+* The item will be consumed and displayed in the Alchenomicon.
 <br>
 ![](http://i.imgur.com/RfzwPHk.png)
