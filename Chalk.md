@@ -1,5 +1,5 @@
 * Chalk is an item used to make Alchemical Circles.
 * 2 - 4 Chalk is dropped when a [[Chalk Block]] is broken.
 * There are 3 sizes of Alchemical Circles.
-* You can adjust the size of it with V and SHIFT+V.
+* You can adjust the size of it with V and SNEAK+V.
 * It is needed to create a [[Transmutation Tablet]].
